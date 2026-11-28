@@ -51,7 +51,7 @@ The evaluation approach includes:
 | 03 | Adversarial Prompt Injection and Multi-Turn Strategy Evaluation | Planned |
 | 04 | Multi-Turn Instruction Adherence and Pragmatic Rigidity | Planned |
 | 05 | Consensus Mirage and Uncertainty Calibration | Planned |
-| 06 | Unwarranted Information Omission and Excessive Editorial Intervention | Draft completed |
+| 06 | [Unwarranted Information Omission and Excessive Editorial Intervention](cases/case-06-unwarranted-information-omission.md) | Draft completed |
 | 07 | Unintended Code-Switching and Cross-Linguistic Interference | Planned |
 | 08 | Speaker Attribution Errors and Pragmatic Misinterpretation | Planned |
 
