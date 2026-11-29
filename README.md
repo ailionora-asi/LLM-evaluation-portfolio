@@ -54,6 +54,7 @@ The evaluation approach includes:
 | 06 | [Unwarranted Information Omission and Excessive Editorial Intervention](cases/case-06-unwarranted-information-omission.md) | Draft completed |
 | 07 | Unintended Code-Switching and Cross-Linguistic Interference | Planned |
 | 08 | Speaker Attribution Errors and Pragmatic Misinterpretation | Planned |
+| 09 | [Multi-Turn Error Taxonomy — DeepSeek](cases/case-09-deepseek-multi-turn-error-taxonomy.md) | Draft completed |
 
 ## Research Principles
 
