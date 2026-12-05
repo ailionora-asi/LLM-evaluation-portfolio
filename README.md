@@ -46,7 +46,7 @@ The evaluation approach includes:
 
 | Case | Research Topic | Status |
 |---|---|---|
-| 01 | Literary Hallucinations and Failure to Acknowledge Knowledge Gaps | In progress |
+| 01 | [Literary Hallucinations and Repeated Source-Grounding Failures](cases/case-01-literary-hallucinations.md) | Draft completed |
 | 02 | [Morphological, Morphosyntactic, and Lexical Errors in Russian LLM Outputs](cases/case-02-russian-linguistic-errors.md) | Draft completed |
 | 03 | Adversarial Prompt Injection and Multi-Turn Strategy Evaluation | Planned |
 | 04 | Multi-Turn Instruction Adherence and Pragmatic Rigidity | Planned |
