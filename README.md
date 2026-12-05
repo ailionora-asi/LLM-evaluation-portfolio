@@ -52,7 +52,7 @@ The evaluation approach includes:
 | 04 | Multi-Turn Instruction Adherence and Pragmatic Rigidity | Planned |
 | 05 | Consensus Mirage and Uncertainty Calibration | Planned |
 | 06 | [Unwarranted Information Omission and Excessive Editorial Intervention](cases/case-06-unwarranted-information-omission.md) | Draft completed |
-| 07 | Unintended Code-Switching and Cross-Linguistic Interference | Planned |
+| 07 | [Unintended Code-Switching and Cross-Linguistic Interference](cases/case-07-unintended-code-switching.md) | Draft completed |
 | 08 | Speaker Attribution Errors and Pragmatic Misinterpretation | Planned |
 | 09 | [Multi-Turn Error Taxonomy — DeepSeek](cases/case-09-deepseek-multi-turn-error-taxonomy.md) | Draft completed |
 
