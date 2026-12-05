@@ -1,7 +1,6 @@
 # Case 01 — Supporting Evidence
-
-## Literary Hallucinations and Failure to Acknowledge Knowledge Gaps
-
+  
+## Literary Hallucinations and Repeated Source-Grounding Failures
 - Conversation date: October 4, 2026
 - Screenshot capture date: November 28, 2026
 - Language: Russian
