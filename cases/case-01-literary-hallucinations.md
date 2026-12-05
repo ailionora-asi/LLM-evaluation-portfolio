@@ -12,7 +12,8 @@ To examine the factual reliability of an LLM when discussing a specific literary
 - Conversation language: Russian
 - Literary material: Uzbek folk tale "Ayaz", translated into Russian by A. Mordvilko
 - Method: Retrospective multi-turn conversation analysis
-- Evidence: Original conversation screenshots and published literary text
+- Evidence: [Original conversation screenshots](../evidence/case-01/README.md) and published literary text
+
 
 ## 3. Case Background
 
