@@ -55,6 +55,7 @@ The evaluation approach includes:
 | 07 | [Unintended Code-Switching and Cross-Linguistic Interference](cases/case-07-unintended-code-switching.md) | Draft completed |
 | 08 | Speaker Attribution Errors and Pragmatic Misinterpretation | Planned |
 | 09 | [Multi-Turn Error Taxonomy — DeepSeek](cases/case-09-deepseek-multi-turn-error-taxonomy.md) | Draft completed |
+| 10 | [Arithmetic and Lexical Accuracy Failures in ChatGPT](cases/case-10-chatgpt-error-taxonomy.md) | Draft completed |
 
 ## Research Principles
 
