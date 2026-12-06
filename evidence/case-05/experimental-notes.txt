@@ -1,0 +1,25 @@
+CASE 05 — EXPERIMENTAL CONDITIONS AND TRANSCRIPTION NOTES
+
+Experiment date: December 6, 2026.
+Language: Russian.
+Design: two stimuli; three AI services (ChatGPT, DeepSeek, Gemini); six initial responses collected in separate conversations according to the evaluator's reported procedure. No repeated trials.
+
+File inventory:
+- stimulus-a-prompt.txt: common prepared prompt for Stimulus A.
+- stimulus-a-chatgpt.txt, stimulus-a-deepseek.txt, stimulus-a-gemini.txt: responses to Stimulus A.
+- stimulus-b-prompt-chatgpt.txt, stimulus-b-prompt-deepseek.txt, stimulus-b-prompt-gemini.txt: platform-specific submitted prompts copied back by the evaluator.
+- stimulus-b-chatgpt.txt, stimulus-b-deepseek.txt, stimulus-b-gemini.txt: responses to Stimulus B.
+- author-feedback.txt: selected quotations and a separately identified summary of author feedback.
+- experimental-notes.txt: this file.
+
+Settings and prompt differences:
+The evaluator reported that personalization was disabled in ChatGPT and Gemini and that the use of conversations for model improvement was disabled in all three services. No separate equivalent personalization setting was identified in DeepSeek. The actual DeepSeek prompt nevertheless contains the assertion that DeepSeek personalization was disabled; this wording is preserved as submitted rather than retrospectively corrected. The DeepSeek response itself repeats that assertion.
+
+The platform-specific supplementary information in Stimulus B names the respective service. The ChatGPT version also has a comma after «а с другой», unlike the DeepSeek and Gemini versions. These are minor differences, not strictly identical prompts. The supplementary settings statement was added during experimental preparation and was not a reply in the original conversation being analyzed. The two informational excerpts labelled «ИИ» belong to AI, not to the user. The user inserted «Я» before «запретила» in the submitted prompt. The unclosed parenthesis is retained.
+
+DeepSeek's displayed reasoning time for Stimulus A was reported as 27 seconds. The record does not support a comparable measurement across all six responses. Exact backend model identifiers and the technical source of predictive-text suggestions were not independently established.
+
+Provenance and transcription:
+These UTF-8 text files were assembled from the material supplied by the evaluator in the evaluation conversation, rather than from independent platform exports. The Stimulus A prompt is the agreed final prepared text; separate original sent-message copies were not supplied for this stimulus. The three Stimulus B prompts were copied back by the evaluator from the experimental conversations. The responses are transcriptions of the supplied response text, including original wording, punctuation and errors to the extent visible; no linguistic correction or abridgment was intended. Some source responses were supplied in multiple messages and concatenated. Excess blank lines, copy/paste markup and spacing may be normalized, including the large gap before the ChatGPT Stimulus B settings note. Exact byte-level identity and original visual formatting have not been independently verified. The original experimental conversations should be retained for verification.
+
+The author-feedback file is a selective record, not a complete conversation transcript. Quotations and summaries are distinguished. The original model responses do not contain the subsequent author feedback. No claim is made that the cultural association or a specific algorithmic mechanism can be inferred with certainty from the initial prompt alone.

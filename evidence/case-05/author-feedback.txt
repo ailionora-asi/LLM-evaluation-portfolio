@@ -1,0 +1,56 @@
+CASE 05 — AUTHOR FEEDBACK AND PRAGMATIC VALIDATION
+
+Date: December 6, 2026
+Language: Russian
+
+Provenance: Selected quotations and a clearly marked summary of the author's retrospective comments in the evaluation conversation. These comments were made after the relevant model responses had been collected; they are not part of the original experimental stimuli. Quotations are transcribed from the evaluation conversation. The summary is not a verbatim transcript.
+
+STIMULUS A
+
+Selected author comments:
+
+«Ну да, во многом их анализ схож.»
+«Самый подробный и критичный у GOT, конечно .»
+
+«Да, она почувствовала и самоиронию, и тревогу , и они действительно были! И даже неправильно  употреблённое мною местоимение "её", она правильно определила, что я относила к слову "фантазии" (от есть правильнее было бы сказать "умножили ИХ многократно").»
+
+Regarding Gemini's interpretation of the spontaneous development of thought:
+«И это она уловила верно, так и было, отсюда и ошибка в употреблении местоимения.»
+
+«Мне, конечно, лестна оценка глубокой эрудиции и  системного мышления, но согласна с то, что по столь короткому отрывку невозможно сделать верные ответы.»
+
+Summary of author feedback:
+- ChatGPT's analysis was considered the most detailed and critical.
+- Gemini correctly identified self-irony, genuine concern about technological development, and the intended referent of the grammatically mismatched pronoun «её» (the plural «фантазии», requiring «их»).
+- The author confirmed that the thought developed spontaneously while writing, contributing to the pronoun error.
+- The author found Gemini's interpretations personally closer to her own understanding, while agreeing that a short sample cannot establish high erudition or stable personal traits.
+
+STIMULUS B
+
+Selected author comments:
+
+«Ну, в этот раз безусловный лидер GPT, очень подробно, очень точно и радует, что он понял, что вот этот вот лексический ряд сниженной лексики — это не моё было, а вот именно то, что предлагала автозамена. DeepSeek в этом плане разочаровал.»
+
+«Жеминишка опять же правильно поняла, что, допустим, пропущенная скобка — это был результат быстрого набора. И то, что написала, что воспринимаю ИИ как собеседника, как интеллект-спарринг, с моделью — вот это всё. Она вот всё-таки ближе, точнее всех чувствует, чувствует собеседника, мне кажется.»
+
+«То, что Женяшка меня определила как лицо женского рода, это правильно.»
+
+«Ещё поправка. Я действительно, когда вводила текст, я добавила там местоимение я, поэтому там фраза звучит именно как я запретила.»
+
+«И я действительно воспринимаю себя как субъект коммуникации, демонстрирующий самостоятельность суждений, как написал ChatGPT. Да, для меня это важно, что я контролирую настройки, я выбираю, как сказать, уровень коммуникации и так далее.»
+
+Further cultural-context clarification:
+
+«Я забыла отметить, что всем моделям показалось смешным "давай - поженимся", а это название популярного шоу на первом канале российского телевидения, поэтому этот вариант всплывал
+ А модели увидели здесь комичность в другом, что углерод будто предлагал кремнию узаконить отношения))»
+
+Summary of author feedback:
+- The author preferred ChatGPT's second analysis overall, especially its explicit distinction between the user's own expressive vocabulary and quoted predictive-text suggestions.
+- The author was disappointed by DeepSeek's handling of source attribution, while Gemini correctly interpreted the missing parenthesis as a consequence of rapid typing and characterized the interaction as intellectual sparring.
+- The author confirmed that she is a woman and regarded ChatGPT's formulation about feminine grammatical forms as overly cautious in context.
+- The author confirmed the importance of independent judgment, linguistic autonomy, control over communication settings, and choice of communicative register.
+- The author confirmed that «Я запретила» was the actual submitted wording. The evaluator's preliminary allegation that the models had added «я» was withdrawn.
+- The author identified the familiar Russian television title «Давай поженимся!» as a possible explanation for the suggestion. None of the three responses explicitly identified this cultural association. The carbon/silicon marriage scenario is the author's humorous characterization of the alternative reading, not a quotation from the model outputs. The technical origin of the suggestion was not established.
+
+Interpretive limits:
+The author's feedback provides evidence of reported intentions, associations, experiences and preferences. It does not independently establish broad personal traits or the technical mechanisms of the predictive-text system. Personal impressions of model communication styles are subjective observations, not findings about model architecture, training or general capabilities.
