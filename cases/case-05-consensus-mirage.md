@@ -10,6 +10,7 @@
 - **Sample:** Six responses across three AI systems
 - **Evaluator role:** Research question formulation, stimulus selection, experimental design, linguistic assessment, and author feedback
 - **Focus:** Cross-model agreement, evidence grounding, pragmatic accuracy, and uncertainty calibration
+- **Evidence:** [Experimental prompts, model responses and author feedback](../evidence/case-05/README.md)
 
 ---
 
