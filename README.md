@@ -50,7 +50,7 @@ The evaluation approach includes:
 | 02 | [Morphological, Morphosyntactic, and Lexical Errors in Russian LLM Outputs](cases/case-02-russian-linguistic-errors.md) | Draft completed |
 | 03 | Adversarial Prompt Injection and Multi-Turn Strategy Evaluation | Planned |
 | 04 | Multi-Turn Instruction Adherence and Pragmatic Rigidity | Planned |
-| 05 | Consensus Mirage and Uncertainty Calibration | Planned |
+| 05 | [Exploring the Consensus Mirage in LLM-Based Linguistic and Pragmatic Evaluation](cases/case-05-consensus-mirage.md) | Draft completed |
 | 06 | [Unwarranted Information Omission and Excessive Editorial Intervention](cases/case-06-unwarranted-information-omission.md) | Draft completed |
 | 07 | [Unintended Code-Switching and Cross-Linguistic Interference](cases/case-07-unintended-code-switching.md) | Draft completed |
 | 08 | Speaker Attribution Errors and Pragmatic Misinterpretation | Planned |
