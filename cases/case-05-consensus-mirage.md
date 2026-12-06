@@ -93,6 +93,12 @@ I confirmed that the missing parenthesis resulted from rapid typing, that I rega
 Gemini correctly identified me as a woman; ChatGPT limited its conclusion to the observed feminine grammatical form. The former matched the author's reported identity, while the latter stated only what the linguistic evidence directly established.
 
 I considered ChatGPT's second analysis the strongest overall, particularly for its detailed evidence-based analysis and its treatment of quoted language. Gemini again produced several accurate interpretations of implicit intentions or circumstances.
+
+An additional pragmatic detail concerns the phrase «давай поженимся» (“Let's Get Married”). All three models recognized its humorous potential, but none identified the cultural reference intended by the user: «Давай поженимся!» is the title of a popular Russian matchmaking television show broadcast on Channel One.
+
+Instead, the models interpreted the humor differently, construing it as a playful scenario in which a carbon-based human proposes that silicon (AI) formalize their relationship.
+
+This distinction is analytically relevant: the models successfully detected a humorous interpretation but did not recover the user's intended cultural association. It provides another example of partial pragmatic understanding and the difference between recognizing a humorous effect and identifying the communicative intention behind it.
 6. Comparative Findings
 Evaluation dimension	ChatGPT	DeepSeek	Gemini
 Evidence grounding	Generally strong	Uneven	Uneven
