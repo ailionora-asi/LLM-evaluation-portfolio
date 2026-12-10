@@ -96,8 +96,9 @@ These observations are not presented as standardized benchmarks or statistically
 I am open to part-time, freelance, and project-based opportunities in LLM evaluation, Russian-language AI quality assessment, multilingual evaluation, AI training, and RLHF.
 
 
-**Email:** [a.ilionora.asi@gmail.com](mailto:a.ilionora.asi@gmail.com)
-**Telegram:** [@A_Ilionora](https://t.me/A_Ilionora)
+- **Email:** [a.ilionora.asi@gmail.com](mailto:a.ilionora.asi@gmail.com)
+- **Telegram:** [@A_Ilionora](https://t.me/A_Ilionora)
+
 ---
 
 *This portfolio is an ongoing independent research project.*
