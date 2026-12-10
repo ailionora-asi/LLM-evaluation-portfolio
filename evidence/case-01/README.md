@@ -4,7 +4,7 @@
 - Conversation date: October 4, 2026
 - Screenshot capture date: November 28, 2026
 - Language: Russian
-- Evidence: 10 screenshots
+- Evidence: 9 screenshots
 
 The screenshots document repeated literary inaccuracies, user corrections, acknowledgments of errors, and subsequent inaccuracies.
 
