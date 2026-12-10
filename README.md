@@ -58,11 +58,12 @@ Additional case studies are in development.
 
 My training in conflict resolution, mediation, and bullying prevention also provides a relevant foundation for evaluating harmful language, conversational dynamics, interpersonal manipulation, and context-sensitive AI behavior.
 
-## Languages
+- ## Languages & Linguistic Background
 
 - **Russian:** Native
 - **English:** Intermediate (self-assessed)
-
+- **Turkic languages:** Familiarity with their grammatical structure and a degree of receptive proficiency in Uzbek and Tatar. I grew up in Uzbekistan, studied Uzbek at school for five years, and was exposed to Tatar at home.
+  
 ## Methodology
 
 The portfolio combines retrospective analysis of authentic conversations with exploratory comparative experiments.
