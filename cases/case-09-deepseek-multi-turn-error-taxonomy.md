@@ -1,4 +1,4 @@
-:# Case Study #09: Multi-Turn Error Taxonomy — DeepSeek
+ # Case 09 — Multi-Turn Error Taxonomy — DeepSeek
 
 **Auditor:** Ilionora Akmeeva  
 **Domain:** Multilingual LLM Evaluation, Linguistic and Behavioral Analysis  
