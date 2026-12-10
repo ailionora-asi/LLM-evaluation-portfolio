@@ -6,8 +6,8 @@ Independent LLM Evaluator | Russian Language Expert | Linguistic & Behavioral AI
 
 ## About Me
 
-I am a Russian philologist and educator. I began my professional career as a lecturer at the Department of Russian Linguistics and later shifted my professional focus toward English.
-
+I am a Russian philologist and educator. I began my professional career as a university instructor at the Department of Russian Linguistics, Bukhara State University, and later shifted my focus toward English.
+ 
 My lifelong interest in languages extends beyond my formal qualifications. I am particularly interested in comparative linguistics, word formation, semantics, pragmatics, and the relationship between language and culture.
 
 My experience also includes editing literary texts and fairy tales, with particular attention to tone, subtext, cultural nuance, and narrative logic.
